@@ -1,0 +1,13 @@
+Model,Method,T100->T0,ECE_100,ECE_40,ECE_0,Mean_ECE,HC_MalFN_0
+ConcatUnmasked,Uncal,-,0.0765,0.1191,0.2039,0.1221,0.2084
+ConcatUnmasked,T_const_100,-,0.0502,0.0555,0.1164,0.0618,0.1065
+ConcatUnmasked,T_const_all,-,0.0624,0.0491,0.085,0.055,0.0808
+ConcatUnmasked,T_of_r,1.39->2.01,0.0491,0.0501,0.0592,0.0467,0.0487
+MetaBlock,Uncal,-,0.1002,0.1705,0.3459,0.181,0.4242
+MetaBlock,T_const_100,-,0.0369,0.0562,0.1892,0.0702,0.1873
+MetaBlock,T_const_all,-,0.0494,0.0412,0.1396,0.058,0.1139
+MetaBlock,T_of_r,1.68->2.58,0.0388,0.0413,0.0824,0.0445,0.0468
+ConcatMasked,Uncal,-,0.0932,0.1079,0.1532,0.1119,0.1056
+ConcatMasked,T_const_100,-,0.0471,0.039,0.0493,0.0445,0.0413
+ConcatMasked,T_const_all,-,0.0476,0.0373,0.045,0.0431,0.0395
+ConcatMasked,T_of_r,1.64->1.79,0.0477,0.0356,0.04,0.0417,0.0358
